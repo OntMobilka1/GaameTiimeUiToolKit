@@ -2,6 +2,7 @@ package com.example.uikit
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -27,17 +28,15 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.uikit.common.UiKitLogger
 
-//@Preview(showBackground = true)
-//@Composable
-//private fun preprpe() {
-//    UiKitCard(
-//        title = "Schedule",
-//        description = "Easily schedule event/games then find like minded players for battle. You up for it?",
-//        imgRes = R.drawable.e0eede2c998db45f76c40f1c4cc113d1f64011e0
-//    )
-//}
-
+/**
+ * Функция вызова элемента юай карточки
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 @Composable
 fun UiKitCard(
@@ -46,15 +45,21 @@ fun UiKitCard(
     description: String,
     imgRes: Int,
     imgWidth: Int = 120,
-    imgHeight: Int = 100
+    imgHeight: Int = 100,
+    onClick: () -> Unit
 ) {
+
+    UiKitLogger("Main card called")
+
     Box(
         modifier = modifier
             .fillMaxWidth()
             .height(169.dp)
             .clip(RoundedCornerShape(10.dp))
             .background(brush = UiKitColors.redGradient, shape = RoundedCornerShape(10.dp))
+            .clickable(onClick = onClick)
             .padding(horizontal = 24.dp, vertical = 30.dp)
+
     ) {
         Row(
             modifier = Modifier.fillMaxWidth(),

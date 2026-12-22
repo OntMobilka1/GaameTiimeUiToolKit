@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
@@ -18,19 +19,15 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.uikit.R
+import com.example.uikit.common.UiKitLogger
 
-@Composable
-@Preview(showBackground = true)
-private fun prpepre() {
-    UiKitBottomBar(
-        onStatisticClick = {},
-        onDiscoverClick = {},
-        onChatClick = {},
-        onProfileClick = {},
-        onScheduleClick = {}
-    )
-}
-
+/**
+ * Функция вызова элемента нижней панели
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 @Composable
 fun UiKitBottomBar(
@@ -41,6 +38,9 @@ fun UiKitBottomBar(
     onProfileClick: () -> Unit,
     onScheduleClick: () -> Unit
 ) {
+
+    UiKitLogger("BottomBar called")
+
     Box(modifier = modifier.fillMaxWidth().height(110.dp)) {
         Image(
             painter = painterResource(R.drawable.bottombarbackground),

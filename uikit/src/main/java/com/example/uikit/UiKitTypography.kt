@@ -6,6 +6,14 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
+/**
+ * Объект с типографией как на макете
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
+
 object UiKitTypography {
     val sansVar = FontFamily(Font(R.font.public_sans_var))
     val poppinsBold = FontFamily(Font(R.font.poppins_bold))

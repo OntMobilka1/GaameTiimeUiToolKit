@@ -20,15 +20,15 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.uikit.common.UiKitLogger
 
-//@Composable
-//@Preview(showBackground = true)
-//private fun asjsjd() {
-//    UiKitTimer(
-//        minutes = "00",
-//        secundes = "27"
-//    )
-//}
+/**
+ * Функция вызова элемента юай таймера
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 @Composable
 fun UiKitTimer(
@@ -36,6 +36,8 @@ fun UiKitTimer(
     minutes: String,
     secundes: String
 ) {
+    UiKitLogger("Timer called")
+
     Box(
         modifier = modifier
             .size(265.dp, 100.dp)

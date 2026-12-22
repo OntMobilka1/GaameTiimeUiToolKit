@@ -4,6 +4,13 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.LinearGradient
 
+/**
+ * Объект с цветами макета
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 object UiKitColors {
     val accent = Color(0xFF2074F2)

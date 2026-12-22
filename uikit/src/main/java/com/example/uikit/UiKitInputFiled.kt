@@ -11,17 +11,15 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.sp
-//
-//@Composable
-//@Preview(showBackground = true)
-//private fun prevasss() {
-//    UiKitInputField(
-//        textFieldState = "State",
-//        textFiledOnValueChange = {},
-//        placeholderText = "State"
-//    )
-//}
+import com.example.uikit.common.UiKitLogger
 
+/**
+ * Функция вызова элемента юай поля ввода
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 @Composable
 fun UiKitInputField(
@@ -30,6 +28,11 @@ fun UiKitInputField(
     textFiledOnValueChange: (String) -> Unit,
     placeholderText: String,
 ) {
+
+    UiKitLogger(
+        message = "Input Field called"
+    )
+
     TextField(
         value = textFieldState,
         onValueChange = textFiledOnValueChange,
@@ -43,7 +46,8 @@ fun UiKitInputField(
         colors = TextFieldDefaults.colors(
             focusedContainerColor = Color.Transparent,
             unfocusedContainerColor = Color.Transparent,
-            focusedIndicatorColor = UiKitColors.redMainFA5075
+            focusedIndicatorColor = UiKitColors.redMainFA5075,
+            unfocusedIndicatorColor = UiKitColors.redMainFA5075,
         ),
         modifier = modifier.fillMaxWidth(),
     )

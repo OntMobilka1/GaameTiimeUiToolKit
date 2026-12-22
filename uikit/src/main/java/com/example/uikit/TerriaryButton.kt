@@ -18,17 +18,15 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-//
-//@Composable
-//@Preview(showBackground = true)
-//private fun adspadsppdsa() {
-//    TerriaryButton(
-//        onClick = {},
-//        imgRes = R.drawable.dropdown,
-//        title = "Log Out"
-//    )
-//}
+import com.example.uikit.common.UiKitLogger
 
+/**
+ * Функция вызова элемента терриари кнопки
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 @Composable
 fun TerriaryButton(
@@ -36,6 +34,9 @@ fun TerriaryButton(
     imgRes: Int,
     title: String
 ) {
+
+    UiKitLogger("TerriaryButton called")
+
     Button(
         onClick = onClick,
         colors = ButtonDefaults.buttonColors(

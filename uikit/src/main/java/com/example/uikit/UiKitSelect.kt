@@ -15,17 +15,15 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.uikit.common.UiKitLogger
 
-//
-//@Composable
-//@Preview(showBackground = true)
-//private fun aadafds() {
-//    UiKitSelect(
-//        title = "FROM",
-//        description = "MON 8 Jan",
-//        onClick = {}
-//    )
-//}
+/**
+ * Функция вызова элемента юай селекта
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 @Composable
 fun UiKitSelect(
@@ -34,6 +32,8 @@ fun UiKitSelect(
     description: String,
     onClick: () -> Unit
 ) {
+    UiKitLogger("Select called")
+
     Column(
         horizontalAlignment = Alignment.Start,
         verticalArrangement = Arrangement.spacedBy(12.dp),

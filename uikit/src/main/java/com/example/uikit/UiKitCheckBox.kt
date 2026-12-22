@@ -14,15 +14,15 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.example.uikit.common.UiKitLogger
 
-//@Composable
-//@Preview(showBackground = true)
-//private fun aspadsp() {
-//    UiKitCheckBox(
-//        checkedState = false,
-//        onCheckedChange = {}
-//    )
-//}
+/**
+ * Функция вызова элемента юай чекбокса
+ *
+ * Дата созздания: 22.12.2026
+ *
+ * Автор: Участник №1
+ */
 
 @Composable
 fun UiKitCheckBox(
@@ -30,6 +30,9 @@ fun UiKitCheckBox(
     checkedState: Boolean,
     onCheckedChange: (Boolean) -> Unit
 ) {
+
+    UiKitLogger("CheckBox called")
+
     Box(
         modifier = modifier
             .size(18.dp)
